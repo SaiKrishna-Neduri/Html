@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+ .bg{
+    height:200px;
+    width: 200px;
+    margin-left: 50px;
+    background-color: blue;
+    border: 2px solid;
+
+ }
+ .ball{
+    height: 40px;
+    width: 40px;
+    
+    border-radius: 50%;
+    background-color: brown;
+    margin-left: 50px;
+    animation-name: ball;
+    animation-duration: 2sec;
+    animation-iteration-count: infinite;
+ }
+ @keyframes ball{
+    0%{
+        transform: translateY(250px);
+
+    }
+    50%{
+       transform:translateX(20px);   
+   
+    }
+    100%{
+       transform: translateY(250px);
+
+    }
+ }
+
+
+</style>
+<body>
+<div class="bg">
+   <div class="ball"></div>
+
+</div>
+    
+</body>
+</html>
